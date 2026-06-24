@@ -1,0 +1,3995 @@
+{
+  "strategy": "v9 keyframe detector plus Lucas-Kanade optical-flow tracking",
+  "video": "/home/shuow/公共/ws061510/Tweezers_recognition/Tweezers_recognition_1/1.mp4",
+  "output": "/home/shuow/公共/ws061510/Tweezers_recognition/Tweezers_recognition_1/1_tips_v9_industrial_template_test.mp4",
+  "model": "/home/shuow/公共/ws061510/Tweezers_recognition/tip_endpoint_model.pkl",
+  "fps": 30.0,
+  "width": 1126,
+  "height": 842,
+  "total_frames": 1957,
+  "processed_frames": 800,
+  "detector_frames": 7,
+  "tracked_frames": 793,
+  "detector_scale": 1.0,
+  "keyframe_interval": 300,
+  "wall_time_sec": 19.33,
+  "avg_processing_fps": 41.39,
+  "frames": [
+    {
+      "frame_index": 0,
+      "mode": "DETECT",
+      "elapsed_ms": 4765.16,
+      "candidate_count": 83,
+      "tips": [
+        {
+          "entry": [
+            723.0,
+            43.0
+          ],
+          "tip": [
+            704.0,
+            197.0
+          ],
+          "probability": 0.3388,
+          "score": 0.3596,
+          "age": 0
+        }
+      ],
+      "tip_refinement": [
+        {
+          "changed": false,
+          "reason": "already_at_transition",
+          "offset_px": -2.0,
+          "body_width": 32.0
+        }
+      ]
+    },
+    {
+      "frame_index": 5,
+      "mode": "TRACK",
+      "elapsed_ms": 1.61,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            723.1,
+            43.1
+          ],
+          "tip": [
+            704.1,
+            197.1
+          ],
+          "probability": 0.3355,
+          "score": 0.3596,
+          "age": 5
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 10,
+      "mode": "TRACK",
+      "elapsed_ms": 1.55,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            722.97,
+            43.0
+          ],
+          "tip": [
+            703.97,
+            197.0
+          ],
+          "probability": 0.3321,
+          "score": 0.3596,
+          "age": 10
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 15,
+      "mode": "TRACK",
+      "elapsed_ms": 2.43,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            723.15,
+            43.14
+          ],
+          "tip": [
+            704.15,
+            197.14
+          ],
+          "probability": 0.3288,
+          "score": 0.3596,
+          "age": 15
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 20,
+      "mode": "TRACK",
+      "elapsed_ms": 1.93,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            723.07,
+            43.13
+          ],
+          "tip": [
+            704.07,
+            197.13
+          ],
+          "probability": 0.3255,
+          "score": 0.3596,
+          "age": 20
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 25,
+      "mode": "TRACK",
+      "elapsed_ms": 1.53,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            722.96,
+            43.03
+          ],
+          "tip": [
+            703.96,
+            197.03
+          ],
+          "probability": 0.3223,
+          "score": 0.3596,
+          "age": 25
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 30,
+      "mode": "TRACK",
+      "elapsed_ms": 1.73,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            723.03,
+            43.12
+          ],
+          "tip": [
+            704.03,
+            197.12
+          ],
+          "probability": 0.3191,
+          "score": 0.3596,
+          "age": 30
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 35,
+      "mode": "TRACK",
+      "elapsed_ms": 1.6,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            723.34,
+            43.38
+          ],
+          "tip": [
+            704.34,
+            197.38
+          ],
+          "probability": 0.3159,
+          "score": 0.3596,
+          "age": 35
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 40,
+      "mode": "TRACK",
+      "elapsed_ms": 1.6,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            723.23,
+            43.26
+          ],
+          "tip": [
+            704.23,
+            197.26
+          ],
+          "probability": 0.3128,
+          "score": 0.3596,
+          "age": 40
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 45,
+      "mode": "TRACK",
+      "elapsed_ms": 5.88,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            723.15,
+            43.18
+          ],
+          "tip": [
+            704.15,
+            197.18
+          ],
+          "probability": 0.3096,
+          "score": 0.3596,
+          "age": 45
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 50,
+      "mode": "TRACK",
+      "elapsed_ms": 1.48,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            723.11,
+            43.14
+          ],
+          "tip": [
+            704.11,
+            197.14
+          ],
+          "probability": 0.3066,
+          "score": 0.3596,
+          "age": 50
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 55,
+      "mode": "TRACK",
+      "elapsed_ms": 1.84,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            723.11,
+            43.14
+          ],
+          "tip": [
+            704.11,
+            197.14
+          ],
+          "probability": 0.3035,
+          "score": 0.3596,
+          "age": 55
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 60,
+      "mode": "TRACK",
+      "elapsed_ms": 1.44,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            723.14,
+            43.18
+          ],
+          "tip": [
+            704.14,
+            197.18
+          ],
+          "probability": 0.3005,
+          "score": 0.3596,
+          "age": 60
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 65,
+      "mode": "TRACK",
+      "elapsed_ms": 1.64,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            723.09,
+            43.15
+          ],
+          "tip": [
+            704.09,
+            197.15
+          ],
+          "probability": 0.2975,
+          "score": 0.3596,
+          "age": 65
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 70,
+      "mode": "TRACK",
+      "elapsed_ms": 2.2,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            722.98,
+            43.1
+          ],
+          "tip": [
+            703.98,
+            197.1
+          ],
+          "probability": 0.2945,
+          "score": 0.3596,
+          "age": 70
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 75,
+      "mode": "TRACK",
+      "elapsed_ms": 1.58,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            715.52,
+            39.95
+          ],
+          "tip": [
+            696.52,
+            193.95
+          ],
+          "probability": 0.2916,
+          "score": 0.3596,
+          "age": 75
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 80,
+      "mode": "TRACK",
+      "elapsed_ms": 1.55,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            730.44,
+            50.43
+          ],
+          "tip": [
+            711.44,
+            204.43
+          ],
+          "probability": 0.2887,
+          "score": 0.3596,
+          "age": 80
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 85,
+      "mode": "TRACK",
+      "elapsed_ms": 1.79,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            735.59,
+            58.61
+          ],
+          "tip": [
+            716.59,
+            212.61
+          ],
+          "probability": 0.2858,
+          "score": 0.3596,
+          "age": 85
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 90,
+      "mode": "TRACK",
+      "elapsed_ms": 1.67,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            750.0,
+            85.49
+          ],
+          "tip": [
+            731.0,
+            239.49
+          ],
+          "probability": 0.283,
+          "score": 0.3596,
+          "age": 90
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 95,
+      "mode": "TRACK",
+      "elapsed_ms": 2.36,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            738.38,
+            96.43
+          ],
+          "tip": [
+            719.38,
+            250.43
+          ],
+          "probability": 0.2801,
+          "score": 0.3596,
+          "age": 95
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 100,
+      "mode": "TRACK",
+      "elapsed_ms": 1.44,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            783.75,
+            95.31
+          ],
+          "tip": [
+            764.75,
+            249.31
+          ],
+          "probability": 0.2774,
+          "score": 0.3596,
+          "age": 100
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 105,
+      "mode": "TRACK",
+      "elapsed_ms": 1.6,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            784.45,
+            95.8
+          ],
+          "tip": [
+            765.45,
+            249.8
+          ],
+          "probability": 0.2746,
+          "score": 0.3596,
+          "age": 105
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 110,
+      "mode": "TRACK",
+      "elapsed_ms": 1.7,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            784.66,
+            95.49
+          ],
+          "tip": [
+            765.66,
+            249.49
+          ],
+          "probability": 0.2719,
+          "score": 0.3596,
+          "age": 110
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 115,
+      "mode": "TRACK",
+      "elapsed_ms": 1.72,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            784.74,
+            95.57
+          ],
+          "tip": [
+            765.74,
+            249.57
+          ],
+          "probability": 0.2691,
+          "score": 0.3596,
+          "age": 115
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 120,
+      "mode": "TRACK",
+      "elapsed_ms": 1.47,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            784.32,
+            95.62
+          ],
+          "tip": [
+            765.32,
+            249.62
+          ],
+          "probability": 0.2665,
+          "score": 0.3596,
+          "age": 120
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 125,
+      "mode": "TRACK",
+      "elapsed_ms": 1.58,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            784.48,
+            95.42
+          ],
+          "tip": [
+            765.48,
+            249.42
+          ],
+          "probability": 0.2638,
+          "score": 0.3596,
+          "age": 125
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 130,
+      "mode": "TRACK",
+      "elapsed_ms": 8.18,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            784.59,
+            95.5
+          ],
+          "tip": [
+            765.59,
+            249.5
+          ],
+          "probability": 0.2612,
+          "score": 0.3596,
+          "age": 130
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 135,
+      "mode": "TRACK",
+      "elapsed_ms": 1.63,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            784.79,
+            95.15
+          ],
+          "tip": [
+            765.79,
+            249.15
+          ],
+          "probability": 0.2586,
+          "score": 0.3596,
+          "age": 135
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 140,
+      "mode": "TRACK",
+      "elapsed_ms": 16.02,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            784.91,
+            95.19
+          ],
+          "tip": [
+            765.91,
+            249.19
+          ],
+          "probability": 0.256,
+          "score": 0.3596,
+          "age": 140
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 145,
+      "mode": "TRACK",
+      "elapsed_ms": 1.66,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            785.15,
+            95.36
+          ],
+          "tip": [
+            766.15,
+            249.36
+          ],
+          "probability": 0.2535,
+          "score": 0.3596,
+          "age": 145
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 150,
+      "mode": "TRACK",
+      "elapsed_ms": 2.5,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            785.36,
+            95.15
+          ],
+          "tip": [
+            766.36,
+            249.15
+          ],
+          "probability": 0.2509,
+          "score": 0.3596,
+          "age": 150
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 155,
+      "mode": "TRACK",
+      "elapsed_ms": 2.56,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            785.55,
+            95.26
+          ],
+          "tip": [
+            766.55,
+            249.26
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 155
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 160,
+      "mode": "TRACK",
+      "elapsed_ms": 1.93,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            785.64,
+            95.17
+          ],
+          "tip": [
+            766.64,
+            249.17
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 160
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 165,
+      "mode": "TRACK",
+      "elapsed_ms": 1.85,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            785.59,
+            95.21
+          ],
+          "tip": [
+            766.59,
+            249.21
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 165
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 170,
+      "mode": "TRACK",
+      "elapsed_ms": 1.98,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            784.76,
+            96.79
+          ],
+          "tip": [
+            765.76,
+            250.79
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 170
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 175,
+      "mode": "TRACK",
+      "elapsed_ms": 1.45,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            784.67,
+            96.81
+          ],
+          "tip": [
+            765.67,
+            250.81
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 175
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 180,
+      "mode": "TRACK",
+      "elapsed_ms": 2.51,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            784.88,
+            96.66
+          ],
+          "tip": [
+            765.88,
+            250.66
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 180
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 185,
+      "mode": "TRACK",
+      "elapsed_ms": 2.81,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            785.04,
+            96.68
+          ],
+          "tip": [
+            766.04,
+            250.68
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 185
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 190,
+      "mode": "TRACK",
+      "elapsed_ms": 1.62,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            785.18,
+            96.29
+          ],
+          "tip": [
+            766.18,
+            250.29
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 190
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 195,
+      "mode": "TRACK",
+      "elapsed_ms": 2.24,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            822.86,
+            123.8
+          ],
+          "tip": [
+            803.86,
+            277.8
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 195
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 200,
+      "mode": "TRACK",
+      "elapsed_ms": 1.6,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            842.41,
+            118.43
+          ],
+          "tip": [
+            823.41,
+            272.43
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 200
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 205,
+      "mode": "TRACK",
+      "elapsed_ms": 2.54,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            858.39,
+            140.36
+          ],
+          "tip": [
+            839.39,
+            294.36
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 205
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 210,
+      "mode": "TRACK",
+      "elapsed_ms": 1.45,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            889.1,
+            83.02
+          ],
+          "tip": [
+            870.1,
+            237.02
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 210
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 215,
+      "mode": "TRACK",
+      "elapsed_ms": 1.81,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            898.76,
+            67.96
+          ],
+          "tip": [
+            879.76,
+            221.96
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 215
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 220,
+      "mode": "TRACK",
+      "elapsed_ms": 1.4,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            799.02,
+            128.47
+          ],
+          "tip": [
+            780.02,
+            282.47
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 220
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 225,
+      "mode": "TRACK",
+      "elapsed_ms": 1.94,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            755.76,
+            93.36
+          ],
+          "tip": [
+            736.76,
+            247.36
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 225
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 230,
+      "mode": "TRACK",
+      "elapsed_ms": 2.48,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            821.74,
+            -24.66
+          ],
+          "tip": [
+            802.74,
+            129.34
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 230
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 235,
+      "mode": "TRACK",
+      "elapsed_ms": 8.18,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            844.25,
+            -113.51
+          ],
+          "tip": [
+            825.25,
+            40.49
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 235
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 240,
+      "mode": "TRACK",
+      "elapsed_ms": 2.39,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            908.64,
+            -135.35
+          ],
+          "tip": [
+            889.64,
+            18.65
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 240
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 245,
+      "mode": "TRACK",
+      "elapsed_ms": 2.04,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            908.5,
+            -135.52
+          ],
+          "tip": [
+            889.5,
+            18.48
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 245
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 250,
+      "mode": "TRACK",
+      "elapsed_ms": 2.05,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            908.11,
+            -135.5
+          ],
+          "tip": [
+            889.11,
+            18.5
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 250
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 255,
+      "mode": "TRACK",
+      "elapsed_ms": 1.88,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            908.02,
+            -135.31
+          ],
+          "tip": [
+            889.02,
+            18.69
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 255
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 260,
+      "mode": "TRACK",
+      "elapsed_ms": 1.91,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            907.94,
+            -135.29
+          ],
+          "tip": [
+            888.94,
+            18.71
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 260
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 265,
+      "mode": "TRACK",
+      "elapsed_ms": 1.87,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            908.17,
+            -135.39
+          ],
+          "tip": [
+            889.17,
+            18.61
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 265
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 270,
+      "mode": "TRACK",
+      "elapsed_ms": 1.48,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            913.45,
+            -136.26
+          ],
+          "tip": [
+            894.45,
+            17.74
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 270
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 275,
+      "mode": "TRACK",
+      "elapsed_ms": 1.43,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            915.13,
+            -128.16
+          ],
+          "tip": [
+            896.13,
+            25.84
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 275
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 280,
+      "mode": "TRACK",
+      "elapsed_ms": 1.57,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            915.19,
+            -127.97
+          ],
+          "tip": [
+            896.19,
+            26.03
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 280
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 285,
+      "mode": "TRACK",
+      "elapsed_ms": 1.77,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            914.47,
+            -128.53
+          ],
+          "tip": [
+            895.47,
+            25.47
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 285
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 290,
+      "mode": "TRACK",
+      "elapsed_ms": 1.47,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            914.53,
+            -128.7
+          ],
+          "tip": [
+            895.53,
+            25.3
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 290
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 295,
+      "mode": "TRACK",
+      "elapsed_ms": 1.55,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            921.11,
+            -127.11
+          ],
+          "tip": [
+            902.11,
+            26.89
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 295
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 300,
+      "mode": "DETECT",
+      "elapsed_ms": 3660.8,
+      "candidate_count": 59,
+      "tips": [
+        {
+          "entry": [
+            921.34,
+            -127.16
+          ],
+          "tip": [
+            902.34,
+            26.84
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 299
+        },
+        {
+          "entry": [
+            510.0,
+            67.0
+          ],
+          "tip": [
+            573.0,
+            232.0
+          ],
+          "probability": 0.3429,
+          "score": 0.366,
+          "age": 0
+        }
+      ],
+      "tip_refinement": [
+        {
+          "changed": false,
+          "reason": "already_at_transition",
+          "offset_px": -2.0,
+          "body_width": 38.0
+        }
+      ]
+    },
+    {
+      "frame_index": 305,
+      "mode": "TRACK",
+      "elapsed_ms": 7.89,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            915.87,
+            -120.68
+          ],
+          "tip": [
+            896.87,
+            33.32
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 304
+        },
+        {
+          "entry": [
+            509.99,
+            67.03
+          ],
+          "tip": [
+            572.99,
+            232.03
+          ],
+          "probability": 0.3395,
+          "score": 0.366,
+          "age": 5
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 310,
+      "mode": "TRACK",
+      "elapsed_ms": 1.54,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            923.42,
+            -131.93
+          ],
+          "tip": [
+            904.42,
+            22.07
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 309
+        },
+        {
+          "entry": [
+            510.03,
+            67.01
+          ],
+          "tip": [
+            573.03,
+            232.01
+          ],
+          "probability": 0.3361,
+          "score": 0.366,
+          "age": 10
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 315,
+      "mode": "TRACK",
+      "elapsed_ms": 1.61,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            922.81,
+            -132.11
+          ],
+          "tip": [
+            903.81,
+            21.89
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 314
+        },
+        {
+          "entry": [
+            508.68,
+            66.68
+          ],
+          "tip": [
+            571.68,
+            231.68
+          ],
+          "probability": 0.3328,
+          "score": 0.366,
+          "age": 15
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 320,
+      "mode": "TRACK",
+      "elapsed_ms": 1.83,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            942.0,
+            -135.0
+          ],
+          "tip": [
+            923.0,
+            19.0
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 319
+        },
+        {
+          "entry": [
+            455.43,
+            85.45
+          ],
+          "tip": [
+            518.43,
+            250.45
+          ],
+          "probability": 0.3294,
+          "score": 0.366,
+          "age": 20
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 325,
+      "mode": "TRACK",
+      "elapsed_ms": 3.89,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1064.0,
+            -136.0
+          ],
+          "tip": [
+            1045.0,
+            18.0
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 324
+        },
+        {
+          "entry": [
+            456.55,
+            84.52
+          ],
+          "tip": [
+            519.55,
+            249.52
+          ],
+          "probability": 0.3262,
+          "score": 0.366,
+          "age": 25
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 330,
+      "mode": "TRACK",
+      "elapsed_ms": 4.11,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1064.07,
+            -136.19
+          ],
+          "tip": [
+            1045.07,
+            17.81
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 329
+        },
+        {
+          "entry": [
+            368.05,
+            122.35
+          ],
+          "tip": [
+            431.05,
+            287.35
+          ],
+          "probability": 0.3223,
+          "score": 0.366,
+          "age": 30
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 335,
+      "mode": "TRACK",
+      "elapsed_ms": 1.73,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1064.01,
+            -136.42
+          ],
+          "tip": [
+            1045.01,
+            17.58
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 334
+        },
+        {
+          "entry": [
+            434.4,
+            125.22
+          ],
+          "tip": [
+            497.4,
+            290.22
+          ],
+          "probability": 0.3191,
+          "score": 0.366,
+          "age": 35
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 340,
+      "mode": "TRACK",
+      "elapsed_ms": 2.01,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1063.99,
+            -136.45
+          ],
+          "tip": [
+            1044.99,
+            17.55
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 339
+        },
+        {
+          "entry": [
+            415.09,
+            133.52
+          ],
+          "tip": [
+            478.09,
+            298.52
+          ],
+          "probability": 0.3159,
+          "score": 0.366,
+          "age": 40
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 345,
+      "mode": "TRACK",
+      "elapsed_ms": 2.23,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1063.96,
+            -136.58
+          ],
+          "tip": [
+            1044.96,
+            17.42
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 344
+        },
+        {
+          "entry": [
+            414.96,
+            133.69
+          ],
+          "tip": [
+            477.96,
+            298.69
+          ],
+          "probability": 0.3127,
+          "score": 0.366,
+          "age": 45
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 350,
+      "mode": "TRACK",
+      "elapsed_ms": 2.17,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1064.02,
+            -136.56
+          ],
+          "tip": [
+            1045.02,
+            17.44
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 349
+        },
+        {
+          "entry": [
+            414.88,
+            133.79
+          ],
+          "tip": [
+            477.88,
+            298.79
+          ],
+          "probability": 0.3096,
+          "score": 0.366,
+          "age": 50
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 355,
+      "mode": "TRACK",
+      "elapsed_ms": 1.6,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1064.0,
+            -136.47
+          ],
+          "tip": [
+            1045.0,
+            17.53
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 354
+        },
+        {
+          "entry": [
+            402.66,
+            149.49
+          ],
+          "tip": [
+            465.66,
+            314.49
+          ],
+          "probability": 0.3065,
+          "score": 0.366,
+          "age": 55
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 360,
+      "mode": "TRACK",
+      "elapsed_ms": 4.89,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1064.08,
+            -136.61
+          ],
+          "tip": [
+            1045.08,
+            17.39
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 359
+        },
+        {
+          "entry": [
+            404.74,
+            161.89
+          ],
+          "tip": [
+            467.74,
+            326.89
+          ],
+          "probability": 0.3035,
+          "score": 0.366,
+          "age": 60
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 365,
+      "mode": "TRACK",
+      "elapsed_ms": 1.62,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1063.92,
+            -136.5
+          ],
+          "tip": [
+            1044.92,
+            17.5
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 364
+        },
+        {
+          "entry": [
+            388.43,
+            204.42
+          ],
+          "tip": [
+            451.43,
+            369.42
+          ],
+          "probability": 0.3005,
+          "score": 0.366,
+          "age": 65
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 370,
+      "mode": "TRACK",
+      "elapsed_ms": 4.09,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1064.0,
+            -136.56
+          ],
+          "tip": [
+            1045.0,
+            17.44
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 369
+        },
+        {
+          "entry": [
+            368.34,
+            239.79
+          ],
+          "tip": [
+            431.34,
+            404.79
+          ],
+          "probability": 0.2975,
+          "score": 0.366,
+          "age": 70
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 375,
+      "mode": "TRACK",
+      "elapsed_ms": 1.68,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1063.95,
+            -136.7
+          ],
+          "tip": [
+            1044.95,
+            17.3
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 374
+        },
+        {
+          "entry": [
+            307.78,
+            245.7
+          ],
+          "tip": [
+            370.78,
+            410.7
+          ],
+          "probability": 0.2945,
+          "score": 0.366,
+          "age": 75
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 380,
+      "mode": "TRACK",
+      "elapsed_ms": 1.67,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1064.41,
+            -136.86
+          ],
+          "tip": [
+            1045.41,
+            17.14
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 379
+        },
+        {
+          "entry": [
+            289.22,
+            251.03
+          ],
+          "tip": [
+            352.22,
+            416.03
+          ],
+          "probability": 0.2916,
+          "score": 0.366,
+          "age": 80
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 385,
+      "mode": "TRACK",
+      "elapsed_ms": 2.15,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1063.8,
+            -137.89
+          ],
+          "tip": [
+            1044.8,
+            16.11
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 384
+        },
+        {
+          "entry": [
+            395.43,
+            299.85
+          ],
+          "tip": [
+            458.43,
+            464.85
+          ],
+          "probability": 0.2887,
+          "score": 0.366,
+          "age": 85
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 390,
+      "mode": "TRACK",
+      "elapsed_ms": 1.86,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1063.06,
+            -137.33
+          ],
+          "tip": [
+            1044.06,
+            16.67
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 389
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 395,
+      "mode": "TRACK",
+      "elapsed_ms": 1.62,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1062.88,
+            -137.25
+          ],
+          "tip": [
+            1043.88,
+            16.75
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 394
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 400,
+      "mode": "TRACK",
+      "elapsed_ms": 1.89,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1063.17,
+            -134.6
+          ],
+          "tip": [
+            1044.17,
+            19.4
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 399
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 405,
+      "mode": "TRACK",
+      "elapsed_ms": 13.29,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1063.47,
+            -134.46
+          ],
+          "tip": [
+            1044.47,
+            19.54
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 404
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 410,
+      "mode": "TRACK",
+      "elapsed_ms": 1.76,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.6,
+            -30.93
+          ],
+          "tip": [
+            1104.6,
+            123.07
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 409
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 415,
+      "mode": "TRACK",
+      "elapsed_ms": 3.39,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.99,
+            -31.04
+          ],
+          "tip": [
+            1104.99,
+            122.96
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 414
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 420,
+      "mode": "TRACK",
+      "elapsed_ms": 1.97,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1124.02,
+            -31.04
+          ],
+          "tip": [
+            1105.02,
+            122.96
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 419
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 425,
+      "mode": "TRACK",
+      "elapsed_ms": 5.45,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1124.02,
+            -31.06
+          ],
+          "tip": [
+            1105.02,
+            122.94
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 424
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 430,
+      "mode": "TRACK",
+      "elapsed_ms": 2.55,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1124.03,
+            -31.09
+          ],
+          "tip": [
+            1105.03,
+            122.91
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 429
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 435,
+      "mode": "TRACK",
+      "elapsed_ms": 1.95,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1124.01,
+            -31.12
+          ],
+          "tip": [
+            1105.01,
+            122.88
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 434
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 440,
+      "mode": "TRACK",
+      "elapsed_ms": 3.88,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1124.02,
+            -31.07
+          ],
+          "tip": [
+            1105.02,
+            122.93
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 439
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 445,
+      "mode": "TRACK",
+      "elapsed_ms": 1.83,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1124.02,
+            -31.06
+          ],
+          "tip": [
+            1105.02,
+            122.94
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 444
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 450,
+      "mode": "TRACK",
+      "elapsed_ms": 1.67,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1124.02,
+            -31.04
+          ],
+          "tip": [
+            1105.02,
+            122.96
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 449
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 455,
+      "mode": "TRACK",
+      "elapsed_ms": 8.41,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1124.01,
+            -31.0
+          ],
+          "tip": [
+            1105.01,
+            123.0
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 454
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 460,
+      "mode": "TRACK",
+      "elapsed_ms": 3.07,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1124.02,
+            -31.01
+          ],
+          "tip": [
+            1105.02,
+            122.99
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 459
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 465,
+      "mode": "TRACK",
+      "elapsed_ms": 24.5,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1124.01,
+            -31.01
+          ],
+          "tip": [
+            1105.01,
+            122.99
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 464
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 470,
+      "mode": "TRACK",
+      "elapsed_ms": 1.66,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.99,
+            -31.02
+          ],
+          "tip": [
+            1104.99,
+            122.98
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 469
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 475,
+      "mode": "TRACK",
+      "elapsed_ms": 4.32,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.93,
+            -31.01
+          ],
+          "tip": [
+            1104.93,
+            122.99
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 474
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 480,
+      "mode": "TRACK",
+      "elapsed_ms": 5.85,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.86,
+            -31.04
+          ],
+          "tip": [
+            1104.86,
+            122.96
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 479
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 485,
+      "mode": "TRACK",
+      "elapsed_ms": 2.12,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.88,
+            -31.1
+          ],
+          "tip": [
+            1104.88,
+            122.9
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 484
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 490,
+      "mode": "TRACK",
+      "elapsed_ms": 1.84,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.86,
+            -31.1
+          ],
+          "tip": [
+            1104.86,
+            122.9
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 489
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 495,
+      "mode": "TRACK",
+      "elapsed_ms": 13.24,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.84,
+            -31.11
+          ],
+          "tip": [
+            1104.84,
+            122.89
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 494
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 500,
+      "mode": "TRACK",
+      "elapsed_ms": 1.73,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.8,
+            -31.12
+          ],
+          "tip": [
+            1104.8,
+            122.88
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 499
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 505,
+      "mode": "TRACK",
+      "elapsed_ms": 1.63,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.77,
+            -31.07
+          ],
+          "tip": [
+            1104.77,
+            122.93
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 504
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 510,
+      "mode": "TRACK",
+      "elapsed_ms": 1.53,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.77,
+            -31.08
+          ],
+          "tip": [
+            1104.77,
+            122.92
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 509
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 515,
+      "mode": "TRACK",
+      "elapsed_ms": 1.61,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.76,
+            -31.07
+          ],
+          "tip": [
+            1104.76,
+            122.93
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 514
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 520,
+      "mode": "TRACK",
+      "elapsed_ms": 1.43,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.75,
+            -31.07
+          ],
+          "tip": [
+            1104.75,
+            122.93
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 519
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 525,
+      "mode": "TRACK",
+      "elapsed_ms": 12.89,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.75,
+            -31.08
+          ],
+          "tip": [
+            1104.75,
+            122.92
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 524
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 530,
+      "mode": "TRACK",
+      "elapsed_ms": 1.62,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.68,
+            -31.13
+          ],
+          "tip": [
+            1104.68,
+            122.87
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 529
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 535,
+      "mode": "TRACK",
+      "elapsed_ms": 2.02,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.7,
+            -31.15
+          ],
+          "tip": [
+            1104.7,
+            122.85
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 534
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 540,
+      "mode": "TRACK",
+      "elapsed_ms": 1.76,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1123.64,
+            -41.92
+          ],
+          "tip": [
+            1104.64,
+            112.08
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 539
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 545,
+      "mode": "TRACK",
+      "elapsed_ms": 6.3,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1121.85,
+            -63.43
+          ],
+          "tip": [
+            1102.85,
+            90.57
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 544
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 550,
+      "mode": "TRACK",
+      "elapsed_ms": 2.05,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1122.2,
+            -60.54
+          ],
+          "tip": [
+            1103.2,
+            93.46
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 549
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 555,
+      "mode": "TRACK",
+      "elapsed_ms": 2.26,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1122.59,
+            -61.91
+          ],
+          "tip": [
+            1103.59,
+            92.09
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 554
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 560,
+      "mode": "TRACK",
+      "elapsed_ms": 2.86,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1118.18,
+            -66.86
+          ],
+          "tip": [
+            1099.18,
+            87.14
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 559
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 565,
+      "mode": "TRACK",
+      "elapsed_ms": 1.65,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1117.85,
+            -59.41
+          ],
+          "tip": [
+            1098.85,
+            94.59
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 564
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 570,
+      "mode": "TRACK",
+      "elapsed_ms": 1.48,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1117.31,
+            -66.93
+          ],
+          "tip": [
+            1098.31,
+            87.07
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 569
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 575,
+      "mode": "TRACK",
+      "elapsed_ms": 5.44,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1126.01,
+            -16.74
+          ],
+          "tip": [
+            1107.01,
+            137.26
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 574
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 580,
+      "mode": "TRACK",
+      "elapsed_ms": 1.59,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1125.96,
+            -16.9
+          ],
+          "tip": [
+            1106.96,
+            137.1
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 579
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 585,
+      "mode": "TRACK",
+      "elapsed_ms": 1.54,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1125.96,
+            -73.99
+          ],
+          "tip": [
+            1106.96,
+            80.01
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 584
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 590,
+      "mode": "TRACK",
+      "elapsed_ms": 2.23,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1125.74,
+            -73.92
+          ],
+          "tip": [
+            1106.74,
+            80.08
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 589
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 595,
+      "mode": "TRACK",
+      "elapsed_ms": 1.63,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1125.74,
+            -73.85
+          ],
+          "tip": [
+            1106.74,
+            80.15
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 594
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 600,
+      "mode": "DETECT",
+      "elapsed_ms": 974.53,
+      "candidate_count": 9,
+      "tips": [
+        {
+          "entry": [
+            1125.73,
+            -73.71
+          ],
+          "tip": [
+            1106.73,
+            80.29
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 598
+        },
+        {
+          "entry": [
+            879.0,
+            823.0
+          ],
+          "tip": [
+            807.0,
+            698.46
+          ],
+          "probability": 0.1133,
+          "score": 0.1339,
+          "age": 0
+        }
+      ],
+      "tip_refinement": [
+        {
+          "changed": true,
+          "offset_px": -4.0,
+          "body_width": 46.0,
+          "body_strength": 4897.31,
+          "width_threshold": 12.0
+        }
+      ]
+    },
+    {
+      "frame_index": 605,
+      "mode": "TRACK",
+      "elapsed_ms": 3.77,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1125.72,
+            -74.05
+          ],
+          "tip": [
+            1106.72,
+            79.95
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 603
+        },
+        {
+          "entry": [
+            880.11,
+            822.74
+          ],
+          "tip": [
+            808.11,
+            698.21
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 5
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 610,
+      "mode": "TRACK",
+      "elapsed_ms": 9.99,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1125.72,
+            -73.45
+          ],
+          "tip": [
+            1106.72,
+            80.55
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 608
+        },
+        {
+          "entry": [
+            879.12,
+            823.09
+          ],
+          "tip": [
+            807.12,
+            698.55
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 10
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 615,
+      "mode": "TRACK",
+      "elapsed_ms": 2.04,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1125.71,
+            -73.18
+          ],
+          "tip": [
+            1106.71,
+            80.82
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 613
+        },
+        {
+          "entry": [
+            879.46,
+            822.81
+          ],
+          "tip": [
+            807.47,
+            698.27
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 15
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 620,
+      "mode": "TRACK",
+      "elapsed_ms": 2.0,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1125.71,
+            -73.31
+          ],
+          "tip": [
+            1106.71,
+            80.69
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 618
+        },
+        {
+          "entry": [
+            879.46,
+            822.88
+          ],
+          "tip": [
+            807.46,
+            698.34
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 20
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 625,
+      "mode": "TRACK",
+      "elapsed_ms": 2.36,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1125.71,
+            -73.19
+          ],
+          "tip": [
+            1106.71,
+            80.81
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 623
+        },
+        {
+          "entry": [
+            879.43,
+            822.99
+          ],
+          "tip": [
+            807.44,
+            698.45
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 25
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 630,
+      "mode": "TRACK",
+      "elapsed_ms": 4.28,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1125.73,
+            -73.03
+          ],
+          "tip": [
+            1106.73,
+            80.97
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 628
+        },
+        {
+          "entry": [
+            879.47,
+            822.98
+          ],
+          "tip": [
+            807.47,
+            698.44
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 30
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 635,
+      "mode": "TRACK",
+      "elapsed_ms": 1.92,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1125.83,
+            -7.05
+          ],
+          "tip": [
+            1106.83,
+            146.95
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 633
+        },
+        {
+          "entry": [
+            879.45,
+            823.03
+          ],
+          "tip": [
+            807.45,
+            698.49
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 35
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 640,
+      "mode": "TRACK",
+      "elapsed_ms": 1.92,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1118.65,
+            115.79
+          ],
+          "tip": [
+            1099.65,
+            269.79
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 638
+        },
+        {
+          "entry": [
+            879.46,
+            823.01
+          ],
+          "tip": [
+            807.46,
+            698.47
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 40
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 645,
+      "mode": "TRACK",
+      "elapsed_ms": 1.64,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1105.75,
+            207.42
+          ],
+          "tip": [
+            1086.75,
+            361.42
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 643
+        },
+        {
+          "entry": [
+            879.47,
+            823.02
+          ],
+          "tip": [
+            807.48,
+            698.48
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 45
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 650,
+      "mode": "TRACK",
+      "elapsed_ms": 1.81,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1105.92,
+            276.21
+          ],
+          "tip": [
+            1086.92,
+            430.21
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 648
+        },
+        {
+          "entry": [
+            879.49,
+            822.98
+          ],
+          "tip": [
+            807.49,
+            698.45
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 50
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 655,
+      "mode": "TRACK",
+      "elapsed_ms": 1.98,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            1105.45,
+            276.45
+          ],
+          "tip": [
+            1086.45,
+            430.45
+          ],
+          "probability": 0.25,
+          "score": 0.3596,
+          "age": 653
+        },
+        {
+          "entry": [
+            879.47,
+            822.96
+          ],
+          "tip": [
+            807.47,
+            698.42
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 55
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 660,
+      "mode": "TRACK",
+      "elapsed_ms": 2.04,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            879.44,
+            820.58
+          ],
+          "tip": [
+            807.44,
+            696.04
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 60
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 665,
+      "mode": "TRACK",
+      "elapsed_ms": 1.83,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            878.32,
+            825.18
+          ],
+          "tip": [
+            806.32,
+            700.64
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 65
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 670,
+      "mode": "TRACK",
+      "elapsed_ms": 4.97,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            786.0,
+            858.54
+          ],
+          "tip": [
+            714.0,
+            734.0
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 70
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 675,
+      "mode": "TRACK",
+      "elapsed_ms": 11.48,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            737.35,
+            805.96
+          ],
+          "tip": [
+            665.35,
+            681.43
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 75
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 680,
+      "mode": "TRACK",
+      "elapsed_ms": 1.5,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            672.61,
+            728.18
+          ],
+          "tip": [
+            600.62,
+            603.64
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 80
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 685,
+      "mode": "LOST",
+      "elapsed_ms": 192.52,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            703.0,
+            511.54
+          ],
+          "tip": [
+            631.0,
+            387.0
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 84
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 689,
+      "mode": "LOST",
+      "elapsed_ms": 183.23,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            728.98,
+            383.54
+          ],
+          "tip": [
+            656.98,
+            259.0
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 87
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 690,
+      "mode": "TRACK",
+      "elapsed_ms": 1.6,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            730.35,
+            383.75
+          ],
+          "tip": [
+            658.35,
+            259.22
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 88
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 695,
+      "mode": "TRACK",
+      "elapsed_ms": 5.93,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            730.38,
+            383.28
+          ],
+          "tip": [
+            658.38,
+            258.74
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 93
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 700,
+      "mode": "TRACK",
+      "elapsed_ms": 2.1,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            729.5,
+            383.02
+          ],
+          "tip": [
+            657.5,
+            258.48
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 98
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 705,
+      "mode": "TRACK",
+      "elapsed_ms": 1.69,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            729.66,
+            383.12
+          ],
+          "tip": [
+            657.66,
+            258.59
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 103
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 710,
+      "mode": "TRACK",
+      "elapsed_ms": 2.66,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            735.88,
+            382.94
+          ],
+          "tip": [
+            663.88,
+            258.4
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 108
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 715,
+      "mode": "TRACK",
+      "elapsed_ms": 2.0,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            735.92,
+            382.46
+          ],
+          "tip": [
+            663.92,
+            257.93
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 113
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 720,
+      "mode": "TRACK",
+      "elapsed_ms": 7.79,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            736.39,
+            382.56
+          ],
+          "tip": [
+            664.39,
+            258.02
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 118
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 725,
+      "mode": "TRACK",
+      "elapsed_ms": 1.47,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            736.43,
+            382.23
+          ],
+          "tip": [
+            664.44,
+            257.69
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 123
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 729,
+      "mode": "LOST",
+      "elapsed_ms": 190.98,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            755.32,
+            405.46
+          ],
+          "tip": [
+            683.32,
+            280.93
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 126
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 730,
+      "mode": "LOST",
+      "elapsed_ms": 213.24,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            755.32,
+            405.46
+          ],
+          "tip": [
+            683.32,
+            280.93
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 126
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 735,
+      "mode": "TRACK",
+      "elapsed_ms": 4.79,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            831.0,
+            627.54
+          ],
+          "tip": [
+            759.0,
+            503.0
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 131
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 740,
+      "mode": "TRACK",
+      "elapsed_ms": 4.38,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            829.0,
+            628.54
+          ],
+          "tip": [
+            757.0,
+            504.0
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 136
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 745,
+      "mode": "TRACK",
+      "elapsed_ms": 5.81,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            828.64,
+            628.6
+          ],
+          "tip": [
+            756.64,
+            504.06
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 141
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 750,
+      "mode": "TRACK",
+      "elapsed_ms": 1.61,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            845.15,
+            638.41
+          ],
+          "tip": [
+            773.15,
+            513.87
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 146
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 755,
+      "mode": "TRACK",
+      "elapsed_ms": 1.73,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            844.66,
+            639.05
+          ],
+          "tip": [
+            772.66,
+            514.52
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 151
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 760,
+      "mode": "TRACK",
+      "elapsed_ms": 1.94,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            843.96,
+            640.87
+          ],
+          "tip": [
+            771.96,
+            516.33
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 156
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 765,
+      "mode": "TRACK",
+      "elapsed_ms": 1.71,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            843.91,
+            641.05
+          ],
+          "tip": [
+            771.92,
+            516.51
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 161
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 770,
+      "mode": "TRACK",
+      "elapsed_ms": 2.14,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            843.71,
+            639.27
+          ],
+          "tip": [
+            771.72,
+            514.73
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 166
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 775,
+      "mode": "TRACK",
+      "elapsed_ms": 2.31,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            843.27,
+            638.26
+          ],
+          "tip": [
+            771.27,
+            513.72
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 171
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 780,
+      "mode": "TRACK",
+      "elapsed_ms": 1.63,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            884.1,
+            626.83
+          ],
+          "tip": [
+            812.1,
+            502.29
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 176
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 785,
+      "mode": "TRACK",
+      "elapsed_ms": 1.83,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            880.82,
+            602.33
+          ],
+          "tip": [
+            808.82,
+            477.79
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 181
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 790,
+      "mode": "TRACK",
+      "elapsed_ms": 7.94,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            879.0,
+            600.54
+          ],
+          "tip": [
+            807.0,
+            476.0
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 186
+        }
+      ],
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 795,
+      "mode": "TRACK",
+      "elapsed_ms": 8.3,
+      "candidate_count": 0,
+      "tips": [
+        {
+          "entry": [
+            849.52,
+            670.49
+          ],
+          "tip": [
+            777.52,
+            545.96
+          ],
+          "probability": 0.25,
+          "score": 0.1339,
+          "age": 191
+        }
+      ],
+      "tip_refinement": []
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "strategy": "v9 still-image detector applied frame-by-frame to video",
+  "video": "/home/shuow/公共/ws061510/Tweezers_recognition/Tweezers_recognition_1/1.mp4",
+  "output": "/home/shuow/公共/ws061510/Tweezers_recognition/Tweezers_recognition_1/1_tips_v9_test_scale05.mp4",
+  "model": "/home/shuow/公共/ws061510/Tweezers_recognition/tip_endpoint_model.pkl",
+  "fps": 30.0,
+  "width": 1126,
+  "height": 842,
+  "total_frames": 1957,
+  "processed_frames": 5,
+  "scale": 0.5,
+  "wall_time_sec": 5.57,
+  "frames": [
+    {
+      "frame_index": 0,
+      "branches": [
+        {
+          "probability": 0.2996,
+          "score": 0.3223,
+          "entry": [
+            836.0,
+            86.0
+          ],
+          "tip": [
+            326.0,
+            282.0
+          ],
+          "entry_side": "T",
+          "length": 546.36,
+          "angle": 158.98,
+          "mask_name": "gray<180"
+        }
+      ],
+      "candidate_count": 23,
+      "elapsed_ms": 1305.0,
+      "tip_refinement": [
+        {
+          "changed": false,
+          "reason": "large_shift_rejected",
+          "offset_px": -20.0
+        }
+      ]
+    },
+    {
+      "frame_index": 1,
+      "branches": [
+        {
+          "probability": 0.335,
+          "score": 0.356,
+          "entry": [
+            786.0,
+            92.0
+          ],
+          "tip": [
+            316.0,
+            274.0
+          ],
+          "entry_side": "T",
+          "length": 504.0,
+          "angle": 158.83,
+          "mask_name": "gray<180"
+        }
+      ],
+      "candidate_count": 16,
+      "elapsed_ms": 1029.32,
+      "tip_refinement": [
+        {
+          "changed": false,
+          "reason": "large_shift_rejected",
+          "offset_px": -22.0
+        }
+      ]
+    },
+    {
+      "frame_index": 2,
+      "branches": [
+        {
+          "probability": 0.3202,
+          "score": 0.3392,
+          "entry": [
+            710.0,
+            90.0
+          ],
+          "tip": [
+            314.0,
+            274.0
+          ],
+          "entry_side": "T",
+          "length": 436.66,
+          "angle": 155.08,
+          "mask_name": "gray<180"
+        }
+      ],
+      "candidate_count": 20,
+      "elapsed_ms": 1128.25,
+      "tip_refinement": [
+        {
+          "changed": false,
+          "reason": "large_shift_rejected",
+          "offset_px": -24.0
+        }
+      ]
+    },
+    {
+      "frame_index": 3,
+      "branches": [
+        {
+          "probability": 0.2909,
+          "score": 0.3091,
+          "entry": [
+            766.0,
+            98.0
+          ],
+          "tip": [
+            438.0,
+            272.0
+          ],
+          "entry_side": "T",
+          "length": 371.3,
+          "angle": 152.05,
+          "mask_name": "gray<160"
+        }
+      ],
+      "candidate_count": 16,
+      "elapsed_ms": 904.38,
+      "tip_refinement": [
+        {
+          "changed": false,
+          "reason": "large_shift_rejected",
+          "offset_px": 24.0
+        }
+      ]
+    },
+    {
+      "frame_index": 4,
+      "branches": [
+        {
+          "probability": 0.2923,
+          "score": 0.3122,
+          "entry": [
+            770.0,
+            84.0
+          ],
+          "tip": [
+            414.0,
+            280.0
+          ],
+          "entry_side": "T",
+          "length": 406.38,
+          "angle": 151.16,
+          "mask_name": "gray<160"
+        }
+      ],
+      "candidate_count": 20,
+      "elapsed_ms": 1102.65,
+      "tip_refinement": [
+        {
+          "changed": false,
+          "reason": "large_shift_rejected",
+          "offset_px": 12.0
+        }
+      ]
+    }
+  ]
+}

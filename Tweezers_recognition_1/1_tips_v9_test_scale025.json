@@ -1,0 +1,119 @@
+{
+  "strategy": "v9 still-image detector applied frame-by-frame to video",
+  "video": "/home/shuow/公共/ws061510/Tweezers_recognition/Tweezers_recognition_1/1.mp4",
+  "output": "/home/shuow/公共/ws061510/Tweezers_recognition/Tweezers_recognition_1/1_tips_v9_test_scale025.mp4",
+  "model": "/home/shuow/公共/ws061510/Tweezers_recognition/tip_endpoint_model.pkl",
+  "fps": 30.0,
+  "width": 1126,
+  "height": 842,
+  "total_frames": 1957,
+  "processed_frames": 5,
+  "scale": 0.25,
+  "wall_time_sec": 0.56,
+  "frames": [
+    {
+      "frame_index": 0,
+      "branches": [
+        {
+          "probability": 0.0594,
+          "score": 0.0737,
+          "entry": [
+            732.0,
+            836.0
+          ],
+          "tip": [
+            716.0,
+            356.0
+          ],
+          "entry_side": "B",
+          "length": 480.28,
+          "angle": 88.09,
+          "mask_name": "gray<180"
+        }
+      ],
+      "candidate_count": 1,
+      "elapsed_ms": 106.06,
+      "tip_refinement": [
+        {
+          "changed": false,
+          "reason": "large_shift_rejected",
+          "offset_px": -58.0
+        }
+      ]
+    },
+    {
+      "frame_index": 1,
+      "branches": [
+        {
+          "probability": 0.0594,
+          "score": 0.0737,
+          "entry": [
+            732.0,
+            836.0
+          ],
+          "tip": [
+            716.0,
+            356.0
+          ],
+          "entry_side": "B",
+          "length": 480.28,
+          "angle": 88.09,
+          "mask_name": "gray<180"
+        }
+      ],
+      "candidate_count": 1,
+      "elapsed_ms": 138.22,
+      "tip_refinement": [
+        {
+          "changed": false,
+          "reason": "large_shift_rejected",
+          "offset_px": -58.0
+        }
+      ]
+    },
+    {
+      "frame_index": 2,
+      "branches": [
+        {
+          "probability": 0.0652,
+          "score": 0.0795,
+          "entry": [
+            728.0,
+            836.0
+          ],
+          "tip": [
+            720.0,
+            352.0
+          ],
+          "entry_side": "B",
+          "length": 484.08,
+          "angle": 89.05,
+          "mask_name": "gray<180"
+        }
+      ],
+      "candidate_count": 1,
+      "elapsed_ms": 125.4,
+      "tip_refinement": [
+        {
+          "changed": false,
+          "reason": "large_shift_rejected",
+          "offset_px": -58.0
+        }
+      ]
+    },
+    {
+      "frame_index": 3,
+      "branches": [],
+      "candidate_count": 0,
+      "elapsed_ms": 27.01,
+      "tip_refinement": []
+    },
+    {
+      "frame_index": 4,
+      "branches": [],
+      "candidate_count": 0,
+      "elapsed_ms": 35.65,
+      "tip_refinement": []
+    }
+  ]
+}
